@@ -1,0 +1,11 @@
+{
+  "baseURL": "https://demoblaze.com",
+  "validuser": {
+    "username": "pavanol",
+    "password": "test@123"
+  },
+  "invaliduser": {
+    "username": "pavanol",
+    "password": "test@123"
+  }
+}
